@@ -1,0 +1,16 @@
+
+# Dataset folder
+finops_ready_data/
+
+# DuckDB database
+*.duckdb
+*.duckdb.wal
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
