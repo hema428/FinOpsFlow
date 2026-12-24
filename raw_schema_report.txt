@@ -1,0 +1,72 @@
+FINOPSFLOW - RAW DATABASE SCHEMA REPORT
+=======================================================
+
+TABLE: raw_aws_billing
+-------------------------------------------------------
+Total columns: 15
+lineItem/UsageStartDate : VARCHAR
+lineItem/UsageAccountId : VARCHAR
+resourceTags/user:Project : VARCHAR
+resourceTags/user:BusinessUnit : VARCHAR
+resourceTags/user:Environment : VARCHAR
+product/region : VARCHAR
+product/ProductName : VARCHAR
+lineItem/ResourceId : VARCHAR
+lineItem/UsageAmount : DOUBLE
+pricing/unit : VARCHAR
+pricing/publicOnDemandCost : DOUBLE
+lineItem/UnblendedCost : DOUBLE
+lineItem/NetAmortizedCost : DOUBLE
+lineItem/CurrencyCode : VARCHAR
+is_anomaly : BIGINT
+STATUS: VERIFIED
+
+TABLE: raw_azure_billing
+-------------------------------------------------------
+Total columns: 15
+Date : VARCHAR
+SubscriptionId : VARCHAR
+ResourceGroup : VARCHAR
+CostCenterBusinessUnit : VARCHAR
+EnvironmentTag : VARCHAR
+ResourceLocation : VARCHAR
+MeterCategory : VARCHAR
+MeterSubCategory : VARCHAR
+Quantity : DOUBLE
+UnitOfMeasure : VARCHAR
+UnitPrice : DOUBLE
+CostInBillingCurrency : DOUBLE
+EffectivePrice : DOUBLE
+BillingCurrencyCode : VARCHAR
+is_anomaly : BIGINT
+STATUS: VERIFIED
+
+TABLE: raw_gcp_billing
+-------------------------------------------------------
+Total columns: 15
+usage_start_time : VARCHAR
+billing_account_id : VARCHAR
+project.id : VARCHAR
+labels.business_unit : VARCHAR
+labels.environment : VARCHAR
+location.region : VARCHAR
+service.description : VARCHAR
+sku.description : VARCHAR
+usage.amount : DOUBLE
+usage.unit : VARCHAR
+cost_at_list : DOUBLE
+cost : DOUBLE
+effective_cost : DOUBLE
+currency : VARCHAR
+is_anomaly : BIGINT
+STATUS: VERIFIED
+
+TABLE: raw_daily_active_users
+-------------------------------------------------------
+Total columns: 5
+date : DATE
+business_unit : VARCHAR
+user_tier : VARCHAR
+daily_active_users : BIGINT
+api_calls : BIGINT
+STATUS: VERIFIED
